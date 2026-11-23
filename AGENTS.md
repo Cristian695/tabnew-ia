@@ -20,3 +20,6 @@ Keep it this small. Do not add components, libraries, or extra pages unless aske
 - `npm run dev` — start the dev server
 - `npm run build` — production build (must pass)
 - `npm start` — serve the production build
+- `npm run lint` — run ESLint (`eslint.config.mjs`)
+- `npm run format` — format files with Prettier (`.prettierrc`)
+- `npm run format:check` — verify formatting without writing
