@@ -12,6 +12,7 @@ Minimal static website: a single page that shows a centered, large, uppercase li
 - `app/layout.tsx` — root layout and `metadata`
 - `app/page.tsx` — the name list (hardcoded `names` array)
 - `app/globals.css` — all styling (dark background, centered flex, large bold uppercase text)
+- `tests/` — Vitest tests that run against the production build
 
 Keep it this small. Do not add components, libraries, or extra pages unless asked.
 
@@ -20,6 +21,7 @@ Keep it this small. Do not add components, libraries, or extra pages unless aske
 - `npm run dev` — start the dev server
 - `npm run build` — production build (must pass)
 - `npm start` — serve the production build
+- `npm test` — build, start the production server, run Vitest against it, then stop the server
 - `npm run lint` — run ESLint (`eslint.config.mjs`)
 - `npm run format` — format files with Prettier (`.prettierrc`)
 - `npm run format:check` — verify formatting without writing
