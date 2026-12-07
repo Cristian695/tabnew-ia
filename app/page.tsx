@@ -38,7 +38,7 @@ export default async function Home() {
   return (
     <main>
       <ConfettiOnLoad />
-      <p className="eyebrow">Em manutenção</p>
+      <p className="eyebrow">Em construção</p>
       <h1>
         Estamos neste exato momento reconstruindo o TabNews, um lugar na
         internet para quem trabalha com tecnologia e precisa consumir conteúdos
