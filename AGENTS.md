@@ -2,6 +2,11 @@
 
 Minimal static website: a single page that shows a centered, large, uppercase list of names.
 
+## Workflow
+
+- Never commit or push directly to `main`. Every change goes through a branch and a pull request, even one-line fixes.
+- Merge only after the `Tests`, `ESLint` and `Prettier` checks (`.github/workflows/lint.yml`) pass.
+
 ## Stack
 
 - Next.js (App Router) + React + TypeScript
