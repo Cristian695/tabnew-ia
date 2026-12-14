@@ -6,6 +6,8 @@
     "build": "next build",
     "start": "next start",
     "test": "next build && vitest run",
+    "db:up": "docker compose --env-file .env.development up -d",
+    "db:down": "docker compose --env-file .env.development down",
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",

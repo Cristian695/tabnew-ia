@@ -18,6 +18,7 @@ Minimal static website: a single page that shows a centered, large, uppercase li
 - `app/page.tsx` — the name list (hardcoded `names` array)
 - `app/globals.css` — all styling (dark background, centered flex, large bold uppercase text)
 - `tests/` — Vitest tests that run against the production build
+- `docker-compose.yml` — local Postgres 19 container (credentials in `.env.development`)
 
 Keep it this small. Do not add components, libraries, or extra pages unless asked.
 
@@ -30,3 +31,11 @@ Keep it this small. Do not add components, libraries, or extra pages unless aske
 - `npm run lint` — run ESLint (`eslint.config.mjs`)
 - `npm run format` — format files with Prettier (`.prettierrc`)
 - `npm run format:check` — verify formatting without writing
+- `npm run db:up` — start the local Postgres 19 container
+- `npm run db:down` — stop it (add `-v` after `down` to delete the data volume)
+
+## Local database
+
+`docker-compose.yml` runs `postgres:19.0` on `127.0.0.1:5432`. Credentials and
+`DATABASE_URL` live in `.env.development`, which is committed because it only
+holds throwaway local values. Data persists in the `postgres-data` volume.
