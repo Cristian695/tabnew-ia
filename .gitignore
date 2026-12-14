@@ -16,3 +16,5 @@ npm-debug.log*
 
 # env files
 .env*
+# Local database credentials, safe to share with the team.
+!.env.development
