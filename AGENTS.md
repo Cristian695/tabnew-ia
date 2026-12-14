@@ -10,24 +10,29 @@ Minimal static website: a single page that shows a centered, large, uppercase li
 ## Stack
 
 - Next.js (App Router) + React + TypeScript
-- No client components, no data fetching, no backend. The page is fully static.
+- The page is fully static; the only server code is API route handlers.
 
 ## Structure
 
 - `app/layout.tsx` — root layout and `metadata`
 - `app/page.tsx` — the name list (hardcoded `names` array)
 - `app/globals.css` — all styling (dark background, centered flex, large bold uppercase text)
+- `app/api/v1/status/route.ts` — `GET /api/v1/status` (date, time, database version and connections)
 - `tests/` — Vitest tests that run against the production build
 - `docker-compose.yml` — local Postgres 19 container (credentials in `.env.development`)
 
 Keep it this small. Do not add components, libraries, or extra pages unless asked.
+
+## Tests
+
+- Every route must have an E2E test that accesses the server and the real database.
 
 ## Commands
 
 - `npm run dev` — start the dev server
 - `npm run build` — production build (must pass)
 - `npm start` — serve the production build
-- `npm test` — build, start the production server, run Vitest against it, then stop the server
+- `npm test` — build, start the production server, run Vitest against it (needs `npm run db:up`), then stop the server
 - `npm run lint` — run ESLint (`eslint.config.mjs`)
 - `npm run format` — format files with Prettier (`.prettierrc`)
 - `npm run format:check` — verify formatting without writing
