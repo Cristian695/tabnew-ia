@@ -53,8 +53,7 @@ export async function GET() {
       date: row.date,
       time: row.time,
       database: {
-        // Deliberately wrong: this branch exists to prove the checks catch it.
-        version: "PostgreSQL 15.4",
+        version: row.version,
         open_connections: row.open_connections,
         max_connections: row.max_connections,
       },

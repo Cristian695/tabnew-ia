@@ -58,12 +58,4 @@ describe("GET /api/v1/status", () => {
       status.database.max_connections,
     );
   });
-
-  // Deliberately has no expect: this branch exists to prove that ESLint's
-  // vitest/expect-expect rule catches tests without assertions.
-  it("returns the status payload", async () => {
-    const response = await fetch(`${BASE_URL}/api/v1/status`);
-
-    console.log(await response.json());
-  });
 });
